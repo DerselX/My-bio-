@@ -23,7 +23,7 @@
 ---
 ## **📫 Контакты**  
 - **Telegram**: [@rrriota](https://t.me/rrriota)  
-- **GitHub**: [github.com/derselx](https://github.com/your_username)  
+- **GitHub**: [DerselX](https://github.com/derselx)  
 - **Email**: mesmurziev219@gmail.com
 ---
 
